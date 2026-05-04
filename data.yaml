@@ -1,0 +1,11 @@
+path: D:/Proyecto_Logos_OS/dataset
+train: train/images
+val: train/images
+
+nc: 5
+names:
+  0: kali
+  1: ubuntu
+  2: arch
+  3: debian
+  4: parrot

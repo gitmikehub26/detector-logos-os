@@ -1,0 +1,24 @@
+# Entorno virtual
+yolo_env/
+env/
+venv/
+
+# Archivos grandes
+*.pt
+*.pth
+*.onnx
+*.tflite
+
+# Dataset
+dataset/
+imagenes_raw/
+imagenes_aumentadas/
+
+# Cache de Python
+__pycache__/
+*.pyc
+
+# Archivos locales
+*.log
+*.tmp
+.DS_Store
