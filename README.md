@@ -54,7 +54,8 @@
 
 \# Clonar repositorio
 
-git clone https://github.com/TU\_USUARIO/detector-logos-os.git
+git clone https://github.com/gitmikehub26/detector-logos-os.git
+
 
 cd detector-logos-os
 
